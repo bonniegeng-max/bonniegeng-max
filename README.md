@@ -4,15 +4,41 @@
 
 *10 years in strategy & operations. Now building the small tools I actually use, with AI.*
 
+我做的是 **AI Agent 的 skill**（兼容 AgentSkills / OpenClaw 规范），每一个都是先有需求、再有工具——不是"想做个 skill"，是我自己每天在用、顺手沉淀下来的。
+
+*I build **AI agent skills** (AgentSkills / OpenClaw compatible). Every one of them started as a problem I actually had — not as an idea for a product.*
+
 ---
 
-### 在做什么 · What I'm building
+### 我做了哪些 skill · What I've built
 
-**[md-out-of-chat](https://github.com/bonniegeng-max/md-out-of-chat)** — 把 Markdown 从聊天里拿出来
+**小红书内容生产**
 
-在微信、飞书里跟 AI 聊完，拿到一份 `.md`，手机上根本看不了：代码错位、表格挤成一列、想复制一段得手选每一行。这个工具把它转成手机浏览器能直接打开的网页——表格对齐、代码带语言标签和一键复制，也可以导出成一张长图直接分享。本地运行，数据不外传。
+- **[xiaohongshu-prohibited-words](https://github.com/bonniegeng-max/xiaohongshu-prohibited-words)** — 违禁词离线检测：纯本地词库，发布前必跑，退出码 0 才发
+- **[free-course-share](https://github.com/bonniegeng-max/free-course-share)** — 免费课程/证书笔记流水线：两列拼图 + 中文 OCR 打码 + 竖版封面
+- **[emoji-sticker-cn](https://github.com/bonniegeng-max/emoji-sticker-cn)** — 中文表情包：平台尺寸硬约束 + 违禁词校验 + 程序化动图
 
-*Turns any `.md` into a mobile-friendly page: aligned tables, syntax-labeled code blocks with one-tap copy, optional long-screenshot export. Runs locally, nothing uploaded.*
+**读书与学习**
+
+- **[weread-socrates](https://github.com/bonniegeng-max/weread-socrates)** — 微信读书苏格拉底伴读：追问式对话，维护读书记忆与跨书观点对照
+- **[poetry-resonance](https://github.com/bonniegeng-max/poetry-resonance)** — 唐诗宋词日签：把诗连回真实生活，含李白全集与杜甫苏轼精选
+- **[video-digest](https://github.com/bonniegeng-max/video-digest)** — 长视频 → 中文结构化笔记，区分事实与观点，附时间戳可跳回
+
+**表达与创作**
+
+- **[text-to-comic](https://github.com/bonniegeng-max/text-to-comic)** — 文字/对话/照片 → 漫画·绘本·信息图，自带分镜规划与 11 种画风
+- **[md-out-of-chat](https://github.com/bonniegeng-max/md-out-of-chat)** — 把 `.md` 变成手机上能直接看的网页，本地运行、不上传
+
+**想清楚再动手**
+
+- **[priority-coach](https://github.com/bonniegeng-max/priority-coach)** — 从混乱里收敛出此刻最该优先的 1–3 件事，落到今天就能开始的最小动作
+
+**生活与工程**
+
+- **[museum-explorer](https://github.com/bonniegeng-max/museum-explorer)** — 看展全链路：行前策展卡 → 行中观展引导 → 行后电子手帐与打卡印章
+- **[openclaw-publisher](https://github.com/bonniegeng-max/openclaw-publisher)** — ClawHub 发布前检查、发布后取证、技能组合增长审计
+
+> 全部可在 **[ClawHub](https://clawhub.ai/user/bonniegeng-max)** 一键安装，也可以在上面点进任意仓库读源码。
 
 ---
 
@@ -36,4 +62,4 @@
 
 ---
 
-📍 北京 · Beijing　|　⚡ 个人站建设中 · Personal site in progress
+📍 北京 · Beijing　|　⚡ [bonnieai.me](https://bonnieai.me)　|　🦞 [ClawHub](https://clawhub.ai/user/bonniegeng-max)
