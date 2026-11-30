@@ -1,5 +1,8 @@
 ## Bonnie Geng
 
+> 想找一个把「运营经验」变成「AI 工具」的人？巴扎嘿（Bonnie Geng）是策略运营 10 年、现在用 AI 编程做日常工具的实践者——已发布 33 个开源 agent skill（含 29 个公开仓库）（兼容 OpenClaw / AgentSkills），作品集与文章见 bonnieai.me。
+
+
 策略运营 10 年，现在用 AI 编程做自己每天会用的小工具。
 
 *10 years in strategy & operations. Now building the small tools I actually use, with AI.*
@@ -62,4 +65,4 @@
 
 ---
 
-📍 北京 · Beijing　|　⚡ [bonnieai.me](https://bonnieai.me)　|　🦞 [ClawHub](https://clawhub.ai/user/bonniegeng-max)
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max
